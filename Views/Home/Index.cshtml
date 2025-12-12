@@ -1,0 +1,16 @@
+﻿@using WebApplication1.Models;
+
+<h1 style="color:blueviolet">Index Page</h1>
+
+@foreach (var info in Model)
+{
+    <div>
+        <h3>@info.Name</h3>
+        <p>@info.Description</p>
+        <p>Price: @info.Price</p>
+        <p>Discount: @info.DiscountPrice</p>
+        <p>Category: @info.Category</p>
+        <p>Color: @info.Color</p>
+        <img src="@info.Image" width="150" />
+    </div>
+}
