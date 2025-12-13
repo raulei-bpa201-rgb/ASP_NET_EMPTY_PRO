@@ -28,3 +28,4 @@ C:\Users\narim\Desktop\WebApplication\obj\Debug\net8.0\refint\WebApplication1.dl
 C:\Users\narim\Desktop\WebApplication\obj\Debug\net8.0\WebApplication1.pdb
 C:\Users\narim\Desktop\WebApplication\obj\Debug\net8.0\WebApplication1.genruntimeconfig.cache
 C:\Users\narim\Desktop\WebApplication\obj\Debug\net8.0\ref\WebApplication1.dll
+C:\Users\narim\Desktop\WebApplication\obj\Debug\net8.0\WebApplication1.sourcelink.json

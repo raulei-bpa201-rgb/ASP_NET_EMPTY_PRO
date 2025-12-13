@@ -1,5 +1,5 @@
 ﻿@using WebApplication1.Models;
-
+@model List<Product>
 <h1 style="color:blueviolet">Index Page</h1>
 
 @foreach (var info in Model)
@@ -11,6 +11,6 @@
         <p>Discount: @info.DiscountPrice</p>
         <p>Category: @info.Category</p>
         <p>Color: @info.Color</p>
-        <img src="@info.Image" width="150" />
+        <img src="@info.Image" width="150"/>
     </div>
 }
